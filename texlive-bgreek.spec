@@ -6,10 +6,10 @@
 # catalog-version 0.3
 Name:		texlive-bgreek
 Version:	0.3
-Release:	13
+Release:	14
 Summary:	Using Beccari's fonts in betacode for classical Greek
 Group:		Publishing
-URL:		https://www.ctan.org/tex-archive/language/greek/bgreek
+URL:		https://ctan.org/pkg/bgreek
 License:	LPPL
 Source0:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/bgreek.tar.xz
 Source1:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/bgreek.doc.tar.xz
